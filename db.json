@@ -1,0 +1,14 @@
+{
+  "tickets": [
+    { "id": "#27955336", "cliente": "Cliente A", "assunto": "Apresentando erro log na rotina MATA103", "status": "SLA Estourado", "dias": 4 },
+    { "id": "#27893757", "cliente": "Cliente B", "assunto": "AÇÃO EM CLOUD", "status": "SLA Estourado", "dias": 6 },
+    { "id": "#27956517", "cliente": "Cliente C", "assunto": "Informação ICMS com *,**", "status": "SLA Estourado", "dias": 4 },
+    { "id": "#27961239", "cliente": "Cliente D", "assunto": "AJUSTAR ROTINA AUTOMATICA FINA050", "status": "SLA Estourado", "dias": 4 },
+    { "id": "#27962453", "cliente": "Cliente E", "assunto": "Nota com erro na SEFAZ", "status": "SLA Estourado", "dias": 4 },
+    { "id": "#27976935", "cliente": "Cliente F", "assunto": "AÇÃO EM CLOUD 2", "status": "Parado", "dias": 3 },
+    { "id": "#27982246", "cliente": "Cliente G", "assunto": "Relatório contábil travando", "status": "Parado", "dias": 3 },
+    { "id": "#27987820", "cliente": "Cliente H", "assunto": "Dúvida no fechamento do estoque", "status": "Parado", "dias": 2 },
+    { "id": "#27993005", "cliente": "Cliente I", "assunto": "Lentidão no sistema ao gerar boletos", "status": "Parado", "dias": 1 },
+    { "id": "#27998112", "cliente": "Cliente J", "assunto": "Usuário bloqueado no faturamento", "status": "Parado", "dias": 1 }
+  ]
+}
