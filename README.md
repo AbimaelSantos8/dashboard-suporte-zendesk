@@ -1,59 +1,25 @@
-# DashboardPoUi
+# 📊 Dashboard Gerencial de Atendimento (Zendesk)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.10.
+Este projeto é um painel gerencial (Dashboard) desenvolvido para facilitar o acompanhamento de métricas críticas da operação de suporte, focado na resolução rápida de chamados e controle de SLA.
 
-## Development server
+## 🎯 Objetivo do Projeto
+Atuando na área de suporte a sistemas corporativos, identifiquei a necessidade de ter uma visão mais clara e imediata sobre a saúde da nossa fila de atendimento no Zendesk. 
 
-To start a local development server, run:
+O objetivo deste painel é fornecer à liderança e à equipe uma interface visual clara com os principais KPIs de operação, utilizando os padrões visuais e componentes do **PO UI**, o Design System oficial da TOTVS.
 
-```bash
-ng serve
-```
+## 🚀 Tecnologias Utilizadas
+* **Angular 21:** Framework principal (utilizando estrutura Standalone Components).
+* **PO UI:** Biblioteca de componentes (Design System TOTVS).
+* **TypeScript / HTML / CSS:** Estruturação lógica e visual.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## ⚙️ Funcionalidades
+- **Indicadores Rápidos (Cards):** Visão imediata de SLAs comprometidos, tickets sem interação há mais de 48h e volume de entrada diária.
+- **Gráficos Analíticos:** - Distribuição de assuntos mais frequentes (Dúvidas, Bugs, Acessos).
+  - Acompanhamento do volume de tickets (Abertos x Resolvidos) dos últimos 7 dias.
+- **Tabela de Ação:** Listagem detalhada dos tickets críticos que exigem atuação imediata da equipe, com status visuais para facilitar a identificação.
 
-## Code scaffolding
+## 💻 Como rodar o projeto localmente
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/AbimaelSantos8/dashboard-suporte-zendesk.git
